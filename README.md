@@ -12,6 +12,9 @@
 ## Mock interview recording
 [Recording 12-12 at 20.03.webm](https://github.com/user-attachments/assets/0ddd165a-8a1c-4c1f-839c-9471ecd6244c)
 
+##Updated linked-in banner
+<img width="799" height="416" alt="Screenshot 2026-12-12 223015" src="https://github.com/user-attachments/assets/f9206a76-5aac-4e53-8888-462b309edc18" />
+
 
 ## Contents
 - `interview_prep.md`: five technical answers and two STAR stories
