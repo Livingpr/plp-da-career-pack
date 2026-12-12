@@ -9,6 +9,10 @@
 2. [plp-da-a7-pesapap-growth-analytics](https://github.com/Livingpr/plp-da-a7-pesapap-growth-analytics): KPI scorecard, SQL and A/B test
 3. [plp-da-a3-duka-sales-and-agent-cleanup](https://github.com/Livingpr/plp-da-a3-duka-sales-and-agent-cleanup): pandas, data cleaning and a reusable pipeline
 
+## Mock interview recording
+[Recording 12-12 at 20.03.webm](https://github.com/user-attachments/assets/0ddd165a-8a1c-4c1f-839c-9471ecd6244c)
+
+
 ## Contents
 - `interview_prep.md`: five technical answers and two STAR stories
 - `mock_interview_reflection.md`: reflection and practice plan
