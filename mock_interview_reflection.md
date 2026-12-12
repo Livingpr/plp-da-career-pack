@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | **Candidate** | Eunice Livingproof |
-| **Interviewer** | Hannah |
+| **Interviewer** | Hannah Miriu |
 | **Date** | 12 December 2026 |
 | **Format** | Recorded online call, about 7 minutes |
 | **Role practised** | Data Analyst |
